@@ -1,0 +1,8 @@
+{
+  "dct": "cpu",
+  "hardware": "NVIDIA GeForce RTX 3070",
+  "platform": "Windows",
+  "provenance": "The 28-recording study reused compatible recurrent scores for 38 conditions and trained the six additional conditions. Both linear decoders were refitted with training-derived bounds. Shared controls reuse predictions. Historical waveform costs were retained.",
+  "python": "3.12",
+  "torch": "2.10.0+cu128"
+}

@@ -1,0 +1,135 @@
+{
+  "dsp": {
+    "region": "M1",
+    "channel_limit": 96,
+    "start_s": 0,
+    "duration_s": null,
+    "bin_ms": 50,
+    "tile_bins": 1,
+    "train_fraction": 0.6,
+    "validation_fraction": 0.2,
+    "calibration_s": 2,
+    "history_bins": 4,
+    "warmup_bins": 3,
+    "spike_band": [
+      300,
+      5000
+    ],
+    "power_band": [
+      300,
+      1000
+    ],
+    "threshold_sigma": 4.5,
+    "block": 256,
+    "bits": [
+      4,
+      8
+    ],
+    "factors": [
+      2,
+      4
+    ],
+    "keep": [
+      8,
+      16,
+      64
+    ],
+    "wavelets": [
+      "haar",
+      "db4"
+    ],
+    "ranks": [
+      4,
+      8,
+      16
+    ],
+    "ridge_alphas": [
+      1,
+      100,
+      1000
+    ],
+    "tolerance": 0.02,
+    "focused": true,
+    "feature_ranks": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "hybrid_lag": 9,
+    "integration_ms": 200,
+    "pca_bits": [
+      8
+    ],
+    "only": [],
+    "backend": "cpu",
+    "reuse_transforms": true,
+    "quantizers": [
+      "Uniform",
+      "Mu-law"
+    ],
+    "rates": [
+      10000,
+      5000
+    ],
+    "resample_bits": [
+      16
+    ],
+    "coeff_bits": [
+      16
+    ],
+    "blocks": [],
+    "levels": [],
+    "energies": [],
+    "mand_lags": [
+      1,
+      9
+    ],
+    "feature_bits": [
+      2,
+      4,
+      8
+    ],
+    "feature_bins": [],
+    "channel_counts": [],
+    "tc_sigmas": [],
+    "sbp_bands": [],
+    "lfp_band": [
+      8,
+      100
+    ],
+    "threshold_noise": "mad",
+    "direction_min_speed": 10.0,
+    "match_ms": 0.4,
+    "snippet_ms": 2,
+    "z_limit": 8.0,
+    "keep95": 0.95,
+    "feature_wavelet": "db4",
+    "feature_level": 4
+  },
+  "dct": "cpu",
+  "kalman_shrinkage": 0.05,
+  "lstm": {
+    "hidden": 64,
+    "batch": 128,
+    "epochs": 40,
+    "patience": 5,
+    "learning_rate": 0.001,
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "device": "auto"
+  },
+  "statistics": {
+    "seed": 42,
+    "repetitions": 10000,
+    "flagged": [
+      "indy_20160915_01",
+      "indy_20160916_01",
+      "indy_20161005_06"
+    ]
+  }
+}

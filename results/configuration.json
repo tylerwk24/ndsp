@@ -1,0 +1,135 @@
+{
+  "dct": "cpu",
+  "dsp": {
+    "backend": "cpu",
+    "bin_ms": 50,
+    "bits": [
+      4,
+      8
+    ],
+    "block": 256,
+    "blocks": [],
+    "calibration_s": 2,
+    "channel_counts": [],
+    "channel_limit": 96,
+    "coeff_bits": [
+      16
+    ],
+    "direction_min_speed": 10.0,
+    "duration_s": null,
+    "energies": [],
+    "factors": [
+      2,
+      4
+    ],
+    "feature_bins": [],
+    "feature_bits": [
+      2,
+      4,
+      8
+    ],
+    "feature_level": 4,
+    "feature_ranks": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "feature_wavelet": "db4",
+    "focused": true,
+    "history_bins": 4,
+    "hybrid_lag": 9,
+    "integration_ms": 200,
+    "keep": [
+      8,
+      16,
+      64
+    ],
+    "keep95": 0.95,
+    "levels": [],
+    "lfp_band": [
+      8,
+      100
+    ],
+    "mand_lags": [
+      1,
+      9
+    ],
+    "match_ms": 0.4,
+    "only": [],
+    "pca_bits": [
+      8
+    ],
+    "power_band": [
+      300,
+      1000
+    ],
+    "quantizers": [
+      "Uniform",
+      "Mu-law"
+    ],
+    "ranks": [
+      4,
+      8,
+      16
+    ],
+    "rates": [
+      10000,
+      5000
+    ],
+    "region": "M1",
+    "resample_bits": [
+      16
+    ],
+    "reuse_transforms": true,
+    "ridge_alphas": [
+      1,
+      100,
+      1000
+    ],
+    "sbp_bands": [],
+    "snippet_ms": 2,
+    "spike_band": [
+      300,
+      5000
+    ],
+    "start_s": 0,
+    "tc_sigmas": [],
+    "threshold_noise": "mad",
+    "threshold_sigma": 4.5,
+    "tile_bins": 1,
+    "tolerance": 0.02,
+    "train_fraction": 0.6,
+    "validation_fraction": 0.2,
+    "warmup_bins": 3,
+    "wavelets": [
+      "haar",
+      "db4"
+    ],
+    "z_limit": 8.0
+  },
+  "kalman_shrinkage": 0.05,
+  "lstm": {
+    "batch": 128,
+    "device": "auto",
+    "epochs": 40,
+    "hidden": 64,
+    "learning_rate": 0.001,
+    "patience": 5,
+    "seeds": [
+      11,
+      23,
+      47
+    ]
+  },
+  "statistics": {
+    "flagged": [
+      "indy_20160915_01",
+      "indy_20160916_01",
+      "indy_20161005_06"
+    ],
+    "repetitions": 10000,
+    "seed": 42
+  }
+}
